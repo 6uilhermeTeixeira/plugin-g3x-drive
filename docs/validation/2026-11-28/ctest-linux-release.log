@@ -1,0 +1,9 @@
+Test project /home/ai-agent/plugins-audio/plugin-g3x-drive/build-dsp-release
+    Start 1: driveSweep
+1/2 Test #1: driveSweep .......................   Passed    0.33 sec
+    Start 2: G3XDriveDSP
+2/2 Test #2: G3XDriveDSP ......................   Passed    0.03 sec
+
+100% tests passed, 0 tests failed out of 2
+
+Total Test time (real) =   0.36 sec
